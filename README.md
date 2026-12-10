@@ -1,31 +1,8 @@
-<!--
-Public README draft. Keep assets/ beside this Markdown file when
-copying it into a separate repository as README.md. Commands run from the code
-repository root, not from this documentation directory.
-
-Organization follows VCAR (overview, usage, repository layout), the original
-3D Gaussian Splatting repository (paper introduction and folded arguments),
-and SAGA (teaser and sequential installation/data/reconstruction/segmentation).
-References:
-https://github.com/DDKK0526/VCAR
-https://github.com/graphdeco-inria/gaussian-splatting
-https://github.com/Jumpat/SegAnyGAussians
-
-Title and method description: SDAR_CVPR/config/constants.tex,
-sections/00_abstract.tex, figures/teaser.tex, and figures/overview.tex.
-Images: PNG exports of SDAR_CVPR/figures/assets/
-fig01_rendering_extraction.pdf and fig02_method_overview.pdf, first page,
-longest edge 2400 px. The paper sources were not modified.
-
-Authors, affiliations, paper/project-page links, publication status, and the
-project's BibTeX entry are intentionally omitted until confirmed.
--->
-
 # SeedSurf-GS
 
 **Seed-Guided Mask Alignment and Surface-Distance Regularization for 3D Gaussian Object Segmentation**
 
-[Code](https://github.com/JackBinging/SeedSurf-GS) · [Overview](#overview) · [Installation](#installation) · [Data Preparation](#data-preparation) · [Usage](#usage) · [Citation](#citation)
+[Code](https://github.com/JackBinging/SeedSurf-GS) · [Overview](#overview) · [Results](#segmentation-results) · [Installation](#installation) · [Data Preparation](#data-preparation) · [Usage](#usage) · [Citation](#citation)
 
 This repository presents **SeedSurf-GS**, a framework for extracting objects with clean boundaries from reconstructed 3D Gaussian Splatting scenes.
 
@@ -44,6 +21,14 @@ SeedSurf-GS refines reconstructed Gaussian scenes for object segmentation. A see
 </p>
 
 **Figure 2. Method overview.** Starting from a reliable seed view, mask alignment filters inconsistent predictions and recovers additional masks through projection-guided re-prompting. Contribution supervision and surface-distance regularization then refine object boundaries using aligned masks and depth-derived surface support.
+
+## Segmentation Results
+
+<p align="center">
+  <img src="assets/segmentation_results.gif" alt="Extracted foreground objects from Figurines, Ramen, and Teatime, shown side by side along a synchronized 360-degree orbit." width="100%">
+</p>
+
+**Foreground object extraction.** Results on Figurines, Ramen, and Teatime (left to right), shown along a synchronized 360° orbit. [High-quality video (MP4)](assets/segmentation_results.mp4).
 
 ## Installation
 
