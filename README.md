@@ -266,7 +266,6 @@ This project is released under the [MIT License](https://github.com/DDKK0526/VCA
 
 ## Citation
 
-The bibliographic entry for SeedSurf-GS will be added with the paper release. Please also cite the underlying reconstruction methods when using their implementations:
 
 ```bibtex
 @misc{radegs,
