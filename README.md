@@ -28,7 +28,6 @@ SeedSurf-GS refines reconstructed Gaussian scenes for object segmentation. A see
   <img src="assets/segmentation_results.gif" alt="Extracted foreground objects from Figurines, Ramen, and Teatime, shown side by side along a synchronized 360-degree orbit." width="100%">
 </p>
 
-**Foreground object extraction.** Results on Figurines, Ramen, and Teatime (left to right), shown along a synchronized 360° orbit. [High-quality video (MP4)](assets/segmentation_results.mp4).
 
 ## Installation
 
