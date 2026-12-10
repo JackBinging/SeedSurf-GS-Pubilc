@@ -27,7 +27,7 @@ project's BibTeX entry are intentionally omitted until confirmed.
 
 [Code](https://github.com/JackBinging/SeedSurf-GS) · [Overview](#overview) · [Installation](#installation) · [Data Preparation](#data-preparation) · [Usage](#usage) · [Citation](#citation)
 
-This repository presents **SeedSurf-GS**, a framework for extracting objects with clean boundaries from reconstructed 3D Gaussian Splatting scenes. The implementation uses the project name **SDAR** and builds on RaDe-GS.
+This repository presents **SeedSurf-GS**, a framework for extracting objects with clean boundaries from reconstructed 3D Gaussian Splatting scenes.
 
 <p align="center">
   <img src="assets/fig01_rendering_extraction.png" alt="Accurate full-scene masks can coexist with boundary artifacts in extracted objects; surface-distance regularization constrains Gaussian extensions." width="100%">
@@ -278,7 +278,7 @@ SeedSurf-GS/
 
 ## License
 
-SDAR additions and modifications are available for educational, research, and non-profit use under the [project license](https://github.com/JackBinging/SeedSurf-GS/blob/main/LICENSE.md). Original components and model weights retain their respective licenses.
+This project is released under the [MIT License](https://github.com/DDKK0526/VCAR/blob/master/LICENSE). &#x20;
 
 ## Citation
 
@@ -300,7 +300,3 @@ The bibliographic entry for SeedSurf-GS will be added with the paper release. Pl
   year={2023}
 }
 ```
-
-## Acknowledgements
-
-This project builds upon [RaDe-GS](https://github.com/HKUST-SAIL/RaDe-GS), [Gaussian Splatting Lightning](https://github.com/yzslab/gaussian-splatting-lightning), [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting), [SAM2](https://github.com/facebookresearch/sam2), and [Viser](https://github.com/viser-project/viser). The optional annotation backend uses [SAM3](https://github.com/facebookresearch/sam3). We thank the authors for making their work available.
